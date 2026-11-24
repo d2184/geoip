@@ -77,3 +77,9 @@ geoip
 *.mmdb
 *.srs
 *.mrs
+
+# vibe
+CLAUDE.md
+AGENTS.md
+/.claude/
+/.agents/

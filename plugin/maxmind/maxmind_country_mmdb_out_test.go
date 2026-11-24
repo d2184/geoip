@@ -9,7 +9,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/Loyalsoldier/geoip/lib"
+	"geoip/lib"
+
 	"github.com/maxmind/mmdbwriter"
 )
 

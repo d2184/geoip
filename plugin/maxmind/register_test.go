@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Loyalsoldier/geoip/lib"
+	"geoip/lib"
 )
 
 // captureStdout runs fn and returns everything it writes to os.Stdout.
